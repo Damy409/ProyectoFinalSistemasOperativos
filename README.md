@@ -21,6 +21,17 @@ El objetivo es crear dos aplicaciones de consola que ayuden a un administrador d
 
 Estas funciones estan relacionadas con temas vistos en Sistemas Operativos: usuarios, procesos de administracion, memoria principal, memoria virtual, almacenamiento masivo, subsistema de I/O e interfaz del sistema de archivos.
 
+## Funcionalidades
+
+La herramienta permite:
+
+- Consultar usuarios locales y su último inicio de sesión.
+- Visualizar discos y filesystems conectados.
+- Identificar los diez archivos más grandes de una ruta especificada.
+- Consultar memoria RAM libre y uso de memoria virtual (swap/page file).
+- Realizar copias de seguridad con generación automática de catálogo.
+
+
 ## Como ejecutar la herramienta PowerShell
 
 La herramienta PowerShell esta pensada para Windows.
@@ -77,6 +88,100 @@ El flujo general es:
 5. Pausar para que el usuario lea el resultado.
 6. Volver al menu hasta que el usuario seleccione salir.
 
+## Funcionalidades implementadas
 
+### Opción 1: Usuarios y último login
 
+Permite visualizar los usuarios registrados en el sistema junto con la fecha y hora de su último inicio de sesión.
+
+**Conceptos relacionados:**
+
+- Administración de usuarios.
+- Seguridad y autenticación.
+- Auditoría de accesos.
+
+---
+
+### Opción 2: Discos o filesystems conectados
+
+Muestra los discos o sistemas de archivos disponibles, incluyendo:
+
+- Nombre o identificador.
+- Tipo de filesystem.
+- Tamaño total.
+- Espacio libre disponible.
+
+**Conceptos relacionados:**
+
+- Sistemas de archivos.
+- Almacenamiento masivo.
+- Gestión de recursos.
+
+---
+
+### Opción 3: Diez archivos más grandes
+
+Permite identificar los diez archivos de mayor tamaño dentro de una ruta especificada por el usuario.
+
+La salida incluye:
+
+- Nombre del archivo.
+- Ruta completa.
+- Tamaño.
+
+**Conceptos relacionados:**
+
+- Jerarquía de directorios.
+- Administración del almacenamiento.
+- Optimización del uso del disco.
+
+---
+
+### Opción 4: Memoria libre y swap/page file
+
+Muestra información sobre:
+
+- Memoria RAM libre.
+- Porcentaje de memoria disponible.
+- Espacio de swap o page file utilizado.
+- Porcentaje de utilización.
+
+**Conceptos relacionados:**
+
+- Memoria principal.
+- Memoria virtual.
+- Gestión de memoria.
+
+---
+
+### Opción 5: Backup a memoria USB
+
+Permite realizar una copia de seguridad de un directorio seleccionado por el usuario.
+
+La herramienta:
+
+- Copia todos los archivos y subdirectorios.
+- Genera una carpeta de respaldo con fecha y hora.
+- Crea un archivo `catalogo.csv` que contiene:
+  - Nombre del archivo.
+  - Fecha de última modificación.
+
+**Conceptos relacionados:**
+
+- Sistemas de archivos.
+- Almacenamiento masivo.
+- Operaciones de entrada/salida (I/O).
+- Recuperación y protección de información.
+
+---
+
+## Pruebas realizadas
+
+Se verificó el correcto funcionamiento de todas las funcionalidades implementadas:
+
+- Listado de usuarios y último inicio de sesión.
+- Consulta de discos y espacio disponible.
+- Búsqueda de los diez archivos más grandes.
+- Consulta de memoria libre y uso de swap/page file.
+- Generación de copias de seguridad y catálogo CSV.
 
